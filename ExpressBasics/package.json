@@ -1,0 +1,31 @@
+{
+  "name": "expressapp",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "start1": "node app.js",
+    "dev1": "nodemon app.js",
+    "start2": "node middleWare.js",
+    "dev2": "nodemon middleWare.js",
+    "start3": "node formHandling.js",
+    "dev3": "nodemon formHandling.js",
+    "start4": "node Multer/multter.js",
+    "dev4": "nodemon Multer/multter.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "mongod": "^2.0.0",
+    "mongoose": "^8.16.2",
+    "multer": "^2.0.1",
+    "node": "^24.4.0",
+    "nodemon": "^3.1.10"
+  },
+  "description": ""
+}
